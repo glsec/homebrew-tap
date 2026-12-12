@@ -3,28 +3,28 @@
 class Glsec < Formula
   desc "Security linter for GitLab CI/CD pipelines"
   homepage "https://glsec.github.io"
-  version "1.30.0"
+  version "1.31.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/glsec/glsec/releases/download/v#{version}/glsec_#{version}_darwin_arm64.tar.gz"
-      sha256 "be16b77dcff5484f26a7f1ee42911dbaee96b7f1c56db80e60c0a0ac9e6d5090"
+      sha256 "51b2bb926737fdbb32b73800a624e0ffe3c9ace3563d3b8919ddcdcfaa9d9076"
     end
     on_intel do
       url "https://github.com/glsec/glsec/releases/download/v#{version}/glsec_#{version}_darwin_amd64.tar.gz"
-      sha256 "d0dbe2207de43c1867cbc5c4d8eee1e52be7c76f5eb48c220c568a28a1812f69"
+      sha256 "6ad88965ce45db8bb1af511b0d043364e91951808535bbdc8a31eea8bbd0145e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/glsec/glsec/releases/download/v#{version}/glsec_#{version}_linux_arm64.tar.gz"
-      sha256 "202a28ca1ad9ef793739980fabde011f595ccb21df053ff10820bb64a31a3c45"
+      sha256 "7e024d17394f44d28b5e06b4c599a36050551e3402b4b3ac64eee6774edeed74"
     end
     on_intel do
       url "https://github.com/glsec/glsec/releases/download/v#{version}/glsec_#{version}_linux_amd64.tar.gz"
-      sha256 "4888eba5a916d8fc3b0ef18f925f4884a642dbb71a0d1c7a7f62802a19e91431"
+      sha256 "284f9b653cf24e79f5bc0717b2f5a2ad854538161300f21734ecdde4125a3f12"
     end
   end
 
